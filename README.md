@@ -2,6 +2,19 @@
 
 Ten skills for adults who want to work through an everyday decision one detail at a time. Estimate a balance, compare job costs, check a timeline or draft a reply. Start with a fictional prompt below. Change one fact and ask the assistant to show what changes.
 
+## Install AO Bots
+
+[Choose your app and download the skills](https://github.com/Dally443/ao-bots/tree/install-v6#readme) · [Claude ZIP](https://raw.githubusercontent.com/Dally443/ao-bots/install-v6/downloads/AO-Bots-Claude.zip) · [ChatGPT ZIP](https://raw.githubusercontent.com/Dally443/ao-bots/install-v6/downloads/AO-Bots-ChatGPT.zip)
+
+In Claude Code, run these commands from a terminal to add the AO Apps catalog and install all ten skills. Start a new session, then try the flooring example below.
+
+```sh
+claude plugin marketplace add Dally443/ao-bots
+claude plugin install ao-bots@ao-apps
+```
+
+The downloads page also has individual skill files, installation steps for GitHub Copilot CLI and Codex, and text for workspace editors. These are direct installs. Availability in a provider’s public directory depends on that provider’s review.
+
 ## How to use the skills
 
 Enable AO Bots in Claude, then describe the task or mention the skill by name. In Claude Code, an installed plugin skill can also be invoked by name, such as `/ao-bots:renovation`. If two skills could fit, specify the outcome you want, for example a flight timeline or a voucher balance.
