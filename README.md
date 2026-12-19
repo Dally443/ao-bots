@@ -51,6 +51,8 @@ The answers are AI-generated estimates and drafts. Verify their assumptions, dat
 
 ### Maya Workout Coach
 
+Open [Maya Workout Coach in Grok Bot](https://x.ai/bot/CpNzy9hF3UpM4k4B9qlqL).
+
 > I have 15 minutes and no equipment. Plan a beginner home workout with a warm-up and cool-down, one step at a time.
 > Plan a gentle seated mobility routine for 10 minutes.
 
