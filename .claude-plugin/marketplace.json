@@ -1,0 +1,18 @@
+{
+  "name": "ao-apps",
+  "owner": {
+    "name": "AO Apps by Dallas Mayne",
+    "email": "hello@aoapps.io"
+  },
+  "metadata": {
+    "description": "Install the AO Bots collection of ten text-based skills for everyday planning, calculations and drafts."
+  },
+  "plugins": [
+    {
+      "name": "ao-bots",
+      "source": "./",
+      "description": "Compare a quote, reconcile travel credits, plan a workout or draft a customer reply with ten text-based skills. Recheck the result when one fact changes.",
+      "version": "6.0.0"
+    }
+  ]
+}

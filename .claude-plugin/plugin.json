@@ -1,0 +1,22 @@
+{
+  "name": "ao-bots",
+  "displayName": "AO Bots",
+  "version": "6.0.0",
+  "description": "Compare a quote, reconcile travel credits, plan a workout or draft a customer reply with ten text-based skills. Recheck the result when one fact changes.",
+  "author": {
+    "name": "AO Apps by Dallas Mayne",
+    "email": "hello@aoapps.io"
+  },
+  "keywords": [
+    "travel",
+    "local-business",
+    "customer-reviews",
+    "estimates",
+    "workouts",
+    "listening",
+    "coding",
+    "hockey"
+  ],
+  "icon": "./assets/icon.png",
+  "supportUrl": "https://aoapps.io/contact"
+}
