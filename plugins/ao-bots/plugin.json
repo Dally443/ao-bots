@@ -1,0 +1,27 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ao-bots",
+  "version": "6.0.0",
+  "author": {
+    "name": "AO Apps by Dallas Mayne",
+    "email": "hello@aoapps.io",
+    "url": "https://aoapps.io/"
+  },
+  "description": "Use ten AO workflows for travel, money, local business, workouts, sound, coding and hockey.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "AO Bots",
+        "shortDescription": "Ten specialist assistants",
+        "longDescription": "Choose an AO workflow for a specific task. Review an unused travel credit, check a business recommendation sample or plan a workout. No automatic account connections.",
+        "category": "Productivity",
+        "developerName": "AO Apps by Dallas Mayne",
+        "defaultPrompt": [
+          "I have two notices for the same $420 CAD flight credit and used $120. What should I check next?",
+          "Does AI recommend my business? Give me three fair tests for a plumber in Calgary and show how to score the answers.",
+          "I have two light dumbbells and 15 minutes. Coach me through a beginner session one set at a time."
+        ]
+      }
+    }
+  }
+}

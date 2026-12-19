@@ -1,79 +1,66 @@
-# AO Bots
+# AO Bots • Install ten skills
 
-Ten skills for adults who want to work through an everyday decision one detail at a time. Estimate a balance, compare job costs, check a timeline or draft a reply. Start with a fictional prompt below. Change one fact and ask the assistant to show what changes.
+**AO Apps by Dallas Mayne** · Version 6.0.0 · [Browse the source](https://github.com/Dally443/ao-bots/tree/a7340e731f399b9e6ac3dec79f936e239f18a8cc) · [License](LICENSE) · [File checksums](downloads/SHA256SUMS)
 
-## How to use the skills
+Try one small task. Give Renovation Cost Calculator a 5 by 8 foot floor, 10% waste and 12 square feet per pack. It should suggest four packs. Change the length to 9 feet and check that the answer becomes five.
 
-Enable AO Bots in Claude, then describe the task or mention the skill by name. In Claude Code, an installed plugin skill can also be invoked by name, such as `/ao-bots:renovation`. If two skills could fit, specify the outcome you want, for example a flight timeline or a voucher balance.
+These downloads contain written instructions for your AI app. They work from text you provide. They do not connect to accounts, send messages, post replies, monitor movement or collect usage data for AO. Use fictional examples and check results. Your provider processes your chat under its own terms. Review the [license](LICENSE) before use. The host may charge for access or usage.
 
-In Grok Bot or another compatible plugin host, enable AO Bots, start a fresh chat and select the skill for your task. The root `plugin.json` is for hosts that support the Agent Plugins format. Claude reads `.claude-plugin/plugin.json`. Both manifests refer to the same ten skills. Use one installation per host. The availability of installation and sharing depends on your provider and workspace.
+## Get all ten
 
-### Local installation in Claude Code
+Choose one option for your app. All ZIP files linked here are complete downloads. Import the file without unpacking it unless the instructions say otherwise. Access depends on your plan and workspace. These are direct installs. A public store listing and approval are separate.
 
-From a terminal in the extracted plugin folder, after reviewing the files, run the following commands. This registers a local catalog and installs AO Bots for the current user. Keep the source folder in place. A local installation is independent of directory review.
+| App | File and installation |
+|---|---|
+| Claude | [Claude ZIP](https://raw.githubusercontent.com/Dally443/ao-bots/install-v6/downloads/AO-Bots-Claude.zip) · In [Claude](https://claude.ai/), use the plugin upload option if offered. Individual skills are below. |
+| ChatGPT | [ChatGPT ZIP](https://raw.githubusercontent.com/Dally443/ao-bots/install-v6/downloads/AO-Bots-ChatGPT.zip) · In [Plugins on the web](https://chatgpt.com/plugins), use **Add ZIP file** where available. |
+| Perplexity Computer | [Perplexity ZIP](https://raw.githubusercontent.com/Dally443/ao-bots/install-v6/downloads/AO-Bots-Perplexity.zip) · In [Plugins](https://www.perplexity.ai/plugins), use **Add custom** and upload. You can also import the [public repository](https://github.com/Dally443/ao-bots). |
+| Cursor | [Skill folders](https://raw.githubusercontent.com/Dally443/ao-bots/install-v6/downloads/AO-Bots-Cursor.zip) · Extract into a temporary folder and copy the ten folders inside skills into your project's `.cursor/skills/`. Keep any existing folders of the same name separate. |
+
+## Install one at a time
+
+In Gemini on the web, go to Skills and choose Upload. In Claude, use the option to upload a skill or plugin. For Mistral Vibe Work choose Context → Skills → New Skill. For Microsoft 365 Copilot use an eligible Agent Builder workspace. The last column supplies a name, description and instructions to copy into the editor. Keep any added tools, actions or knowledge sources off to try the text alone.
+
+| Skill | Gemini | Claude | Mistral or Microsoft 365 |
+|---|---|---|---|
+| Find My Money | [ZIP](https://raw.githubusercontent.com/Dally443/ao-bots/install-v6/downloads/gemini/find-my-money.zip) | [ZIP](https://raw.githubusercontent.com/Dally443/ao-bots/install-v6/downloads/claude/find-my-money.zip) | [Copy text](editors/find-my-money.txt) |
+| AI Visibility Checker | [ZIP](https://raw.githubusercontent.com/Dally443/ao-bots/install-v6/downloads/gemini/ai-visibility.zip) | [ZIP](https://raw.githubusercontent.com/Dally443/ao-bots/install-v6/downloads/claude/ai-visibility.zip) | [Copy text](editors/ai-visibility.txt) |
+| Maya Workout Coach | [ZIP](https://raw.githubusercontent.com/Dally443/ao-bots/install-v6/downloads/gemini/maya.zip) | [ZIP](https://raw.githubusercontent.com/Dally443/ao-bots/install-v6/downloads/claude/maya.zip) | [Copy text](editors/maya.txt) |
+| Renovation Cost Calculator | [ZIP](https://raw.githubusercontent.com/Dally443/ao-bots/install-v6/downloads/gemini/renovation.zip) | [ZIP](https://raw.githubusercontent.com/Dally443/ao-bots/install-v6/downloads/claude/renovation.zip) | [Copy text](editors/renovation.txt) |
+| Flight Delay Detective | [ZIP](https://raw.githubusercontent.com/Dally443/ao-bots/install-v6/downloads/gemini/flight-delay.zip) | [ZIP](https://raw.githubusercontent.com/Dally443/ao-bots/install-v6/downloads/claude/flight-delay.zip) | [Copy text](editors/flight-delay.txt) |
+| Missed Revenue Calculator | [ZIP](https://raw.githubusercontent.com/Dally443/ao-bots/install-v6/downloads/gemini/missed-calls.zip) | [ZIP](https://raw.githubusercontent.com/Dally443/ao-bots/install-v6/downloads/claude/missed-calls.zip) | [Copy text](editors/missed-calls.txt) |
+| Review Reply Manager | [ZIP](https://raw.githubusercontent.com/Dally443/ao-bots/install-v6/downloads/gemini/reviews.zip) | [ZIP](https://raw.githubusercontent.com/Dally443/ao-bots/install-v6/downloads/claude/reviews.zip) | [Copy text](editors/reviews.txt) |
+| Vibe Coding Mentor | [ZIP](https://raw.githubusercontent.com/Dally443/ao-bots/install-v6/downloads/gemini/vibe-coding.zip) | [ZIP](https://raw.githubusercontent.com/Dally443/ao-bots/install-v6/downloads/claude/vibe-coding.zip) | [Copy text](editors/vibe-coding.txt) |
+| Personal Sound Studio | [ZIP](https://raw.githubusercontent.com/Dally443/ao-bots/install-v6/downloads/gemini/sound-studio.zip) | [ZIP](https://raw.githubusercontent.com/Dally443/ao-bots/install-v6/downloads/claude/sound-studio.zip) | [Copy text](editors/sound-studio.txt) |
+| Hockey Card Scout | [ZIP](https://raw.githubusercontent.com/Dally443/ao-bots/install-v6/downloads/gemini/hockey-scout.zip) | [ZIP](https://raw.githubusercontent.com/Dally443/ao-bots/install-v6/downloads/claude/hockey-scout.zip) | [Copy text](editors/hockey-scout.txt) |
+
+## Install from a terminal
+
+Run only the pair for your chosen app. These commands register the AO Apps catalog and install AO Bots. Start a new session after installation.
+
+### Claude Code
 
 ```sh
-claude plugin marketplace add ./
+claude plugin marketplace add Dally443/ao-bots
 claude plugin install ao-bots@ao-apps
-claude plugin list
 ```
 
-Start a new Claude Code session and try `/ao-bots:renovation` with the flooring example below. To uninstall this local copy, run `claude plugin uninstall ao-bots@ao-apps` and then `claude plugin marketplace remove ao-apps`.
+### GitHub Copilot CLI
 
-## Privacy and limits
+```sh
+copilot plugin marketplace add Dally443/ao-bots
+copilot plugin install ao-bots@ao-apps
+```
 
-The plugin consists of text instructions and one logo. It contains no account integration, remote service, script, analytics or storage. Your AI provider processes what you type under your account’s terms and settings. These skills use typed facts only and do not need documents, recordings or other files. Omit personal details, names, addresses, card numbers, booking codes, customer identifiers, authentication tokens and confidential business information.
+### Codex CLI
 
-The answers are AI-generated estimates and drafts. Verify their assumptions, dates, units and totals. They do not determine rights, eligibility or claim outcomes. Consult a qualified professional about legal, medical, tax or financial decisions. The workout and sound skills provide written plans only. They cannot start a timer, monitor movement, produce audio or change device settings. The replies and coding examples remain drafts for you to review.
+```sh
+codex plugin marketplace add Dally443/ao-bots --ref install-v6
+codex plugin add ao-bots@ao-apps
+```
 
-## Try a workflow
+## Help
 
-### Find My Money
+If you do not see a skill, check workspace permissions and look under installed plugins. If a detail changes, enter the correction in the same conversation. Direct upload copies may need to be replaced manually when a new version is available.
 
-> Two reminders refer to the same CAD 260 flight credit. I spent CAD 45 after the last statement. What should I verify?
-
-### AI Visibility Checker
-
-> For a repair shop, write three unbranded customer questions. Show me how to distinguish a recommendation from a passing mention.
-
-### Maya Workout Coach
-
-> Help me fit two short sets and a rest into my session. I will tell you how they felt before we change anything.
-
-### Renovation Cost Calculator
-
-> My floor is 5 by 8 feet. Allow 10% waste. Packs cover 12 square feet and cost CAD 35 each. What is the materials subtotal?
-
-### Flight Delay Detective
-
-> My arrival was scheduled for 22:40 and recorded at 01:15 the next day, both UTC−05. Reconstruct the delay and draft one question for the airline.
-
-### Missed Revenue Calculator
-
-> Eight distinct enquiries remain unbooked. At 25% paid conversion I can fit one more job. What is the estimated contribution at CAD 240 per job, CAD 90 variable cost and CAD 65 extra coverage?
-
-### Review Reply Manager
-
-> A customer said the repair was good but they had to call twice for an update. Draft a short reply and suggest one service change.
-
-### Vibe Coding Mentor
-
-> My appointment preview still shows a date after I clear the field. Give me a test to reproduce the problem and check a fix.
-
-### Personal Sound Studio
-
-> Write a seven-minute listening plan with six minutes of rain followed by quiet. Leave out fades and loops.
-
-### Hockey Card Scout
-
-> Pick two forwards and a defender to maximize practice points. The forwards score 87, 84 and 90. The defenders score 83 and 86. Each skater may play once.
-
-## Help and corrections
-
-If the wrong skill starts, check that the plugin is enabled, specify the exact skill name and try a new chat. Ask for calculations in small steps, then type a corrected measurement or count. For an unresolved problem or security concern, email [hello@aoapps.io](mailto:hello@aoapps.io) or [contact AO support](https://aoapps.io/contact). Include the skill name, expected behaviour and a fictional example. Never send customer records, private conversations, passwords or access keys. The contact form is a separate website. Nothing is sent to support by this plugin.
-
-## Publisher and license
-
-**AO Apps by Dallas Mayne**
-
-Read the [license](LICENSE) for the terms covering the plugin, including business use and restrictions on resale and white-label distribution.
+For help, email [hello@aoapps.io](mailto:hello@aoapps.io) with the app, version and a fictional example. Leave out account information and private chats.

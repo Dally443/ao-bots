@@ -1,0 +1,17 @@
+{
+  "name": "ao-apps",
+  "plugins": [
+    {
+      "name": "ao-bots",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ao-bots"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
