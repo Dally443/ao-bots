@@ -51,7 +51,8 @@ The answers are AI-generated estimates and drafts. Verify their assumptions, dat
 
 ### Maya Workout Coach
 
-> Help me fit two short sets and a rest into my session. I will tell you how they felt before we change anything.
+> I have 15 minutes and no equipment. Plan a beginner home workout with a warm-up and cool-down, one step at a time.
+> Plan a gentle seated mobility routine for 10 minutes.
 
 ### Renovation Cost Calculator
 
