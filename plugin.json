@@ -1,21 +1,18 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "ao-bots",
-  "version": "6.0.0",
-  "description": "Compare a quote, reconcile travel credits, plan a workout or draft a customer reply with ten text-based skills. Recheck the result when one fact changes.",
+  "name": "ao-local-business",
+  "version": "1.0.0",
+  "description": "Check how often a local business is recommended in a sample of AI answers. Draft a public reply to a review and choose one service change to test.",
   "author": {
     "name": "AO Apps by Dallas Mayne",
     "email": "hello@aoapps.io",
     "url": "https://aoapps.io/"
   },
-  "homepage": "https://aoapps.io/",
+  "homepage": "https://github.com/Dally443/ao-bots/tree/business",
   "keywords": [
-    "productivity",
-    "planning",
-    "checks",
-    "small-business",
-    "travel",
-    "fitness",
-    "workouts"
-  ]
+    "local-business",
+    "customer-reviews",
+    "ai-visibility"
+  ],
+  "repository": "https://github.com/Dally443/ao-bots"
 }
