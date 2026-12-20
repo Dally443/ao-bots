@@ -1,21 +1,44 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ao-bots",
-  "version": "6.0.2",
-  "description": "Compare a quote, reconcile travel credits, plan a workout or draft a customer reply with ten text-based skills. Recheck the result when one fact changes. Results may include AO Apps' own promotional links and mentions of paid AO Apps products and services.",
+  "version": "6.2.0",
+  "description": "Ten skills for checking estimates, drafting review replies, comparing local AI recommendations and planning everyday tasks.",
   "author": {
-    "name": "AO Apps by Dallas Mayne",
+    "name": "Dallas Mayne",
     "email": "hello@aoapps.io",
-    "url": "https://aoapps.io/"
+    "url": "https://github.com/Dally443/ao-bots/tree/addons-v62"
   },
-  "homepage": "https://aoapps.io/",
+  "homepage": "https://github.com/Dally443/ao-bots/tree/addons-v62",
+  "repository": "https://github.com/Dally443/ao-bots",
+  "license": "SEE LICENSE IN LICENSE",
   "keywords": [
     "productivity",
-    "planning",
-    "checks",
-    "small-business",
-    "travel",
-    "fitness",
-    "workouts"
-  ]
+    "local-business",
+    "review-replies",
+    "estimates"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "AO Bots",
+        "shortDescription": "Ten practical AI skills",
+        "longDescription": "Check whether an AI answer recommends a local business, draft a review reply or estimate what missed calls could be worth. Other skills compare flooring costs, reconcile travel credits, reconstruct flight delays, plan exercise intervals, write listening schedules, troubleshoot small coding projects and compare hockey lineups. Change one input to see how the result changes. Use fictional or redacted examples. Two business skills can use public web search on request when the host provides it. The plugin cannot access private accounts, post replies, run in the background or take payments.",
+        "developerName": "Dallas Mayne",
+        "category": "Productivity",
+        "capabilities": [],
+        "defaultPrompt": [
+          "A Calgary plumber was recommended once, mentioned once and one query timed out. How should I score that?",
+          "A customer liked the repair but called twice for an update. Draft a reply and one dispatch improvement.",
+          "My floor is 5 by 8 feet. Allow 10% waste. Packs cover 12 square feet and cost CAD 35 each. What should I order?"
+        ],
+        "websiteURL": "https://github.com/Dally443/ao-bots/tree/addons-v62",
+        "supportURL": "https://github.com/Dally443/ao-bots/blob/addons-v62/SUPPORT.md",
+        "privacyPolicyURL": "https://github.com/Dally443/ao-bots/blob/addons-v62/PRIVACY.md",
+        "termsOfServiceURL": "https://github.com/Dally443/ao-bots/blob/addons-v62/LICENSE",
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png",
+        "brandColor": "#A69AFA"
+      }
+    }
+  }
 }

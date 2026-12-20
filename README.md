@@ -1,74 +1,64 @@
 # AO Bots
 
-Version 6.0.2
+**Ten skills by Dallas Mayne at AO Apps · Version 6.2.0**
 
-**Disclosure:** AO Bots skills include AO Apps' own promotional links and mentions of AO Apps' paid products and services in their results. Users should know when an answer carries this advertising.
+Give AO Bots a few facts and ask it to check a decision. For example, a plumber gets three AI answers. One recommends the shop, another mentions it and one times out. The shop earned one recommendation in two usable answers. Ask what changes when the third answer arrives.
 
-Ten skills for adults who want to work through an everyday decision one detail at a time. Estimate a balance, compare job costs, check a timeline or draft a reply. Start with a fictional prompt below. Change one fact and ask the assistant to show what changes.
+[Download the plugin ZIP](https://raw.githubusercontent.com/Dally443/ao-bots/addons-v62/downloads/AO-Bots-ChatGPT.zip) · [Privacy](PRIVACY.md) · [Help](SUPPORT.md) · [License](LICENSE)
 
-## How to use the skills
+## Install the collection
 
-Enable AO Bots in Claude, then describe the task or mention the skill by name. If two skills could fit, specify the outcome you want, for example a flight timeline or a voucher balance.
+The [portable plugin](https://raw.githubusercontent.com/Dally443/ao-bots/addons-v62/downloads/AO-Bots-ChatGPT.zip) contains ten skills. Choose the method your host supports. These are direct installation options. Public catalog availability and workspace permissions vary. If you already have AO Bots enabled, check the version before installing another copy.
 
-In Grok Bot or another compatible plugin host, enable AO Bots, start a fresh chat and select the skill for your task. The same ten skills are available in each supported host. Availability and sharing depend on your provider and workspace.
+### ChatGPT on the web
 
-## Privacy and limits
+Download the ZIP and leave it compressed. Open [Plugins](https://chatgpt.com/plugins), choose **Add ZIP file** if offered, and select the download. Review the imported skills, enable the plugin and start a new chat. [ChatGPT plugin help](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt)
 
-The plugin consists of text instructions and one logo. It contains no account integration, remote service, script, analytics or storage. Your AI provider processes what you type under your account’s terms and settings. These skills use typed facts only and do not need documents, recordings or other files. Omit personal details, names, addresses, card numbers, booking codes, customer identifiers, authentication tokens and confidential business information.
+### Codex CLI
 
-The answers are AI-generated estimates and drafts. Verify their assumptions, dates, units and totals. They do not determine rights, eligibility or claim outcomes. Consult a qualified professional about legal, medical, tax or financial decisions. The workout and sound skills provide written plans only. They cannot start a timer, monitor movement, produce audio or change device settings. The replies and coding examples remain drafts for you to review.
+Use a version with the plugin commands. Review the source first. These commands register the AO Apps catalog from this branch, install the plugin and list available plugins.
 
-## Try a workflow
+```sh
+codex plugin marketplace add Dally443/ao-bots --ref addons-v62
+codex plugin add ao-bots@ao-apps
+codex plugin list
+```
 
-### Find My Money
+Start a new session. Ask for the **Renovation Cost Calculator** using the flooring example below. For a local checkout of this branch, run `codex plugin marketplace add ./` from the repository root in place of the first command. Keep that folder in place. [Codex plugin guide](https://developers.openai.com/plugins/build/plugins)
 
-> Two reminders refer to the same CAD 260 flight credit. I spent CAD 45 after the last statement. What should I verify?
+### Cursor and Grok Build
 
-### AI Visibility Checker
+Extract the ZIP into a new folder called `ao-bots`. Put that folder in `~/.cursor/plugins/local/` for the editor. Check that `~/.cursor/plugins/local/ao-bots/plugin.json` sits alongside the `skills` directory and reload the editor. For the Grok Build terminal UI, use `~/.grok/plugins/ao-bots/`. Local imports depend on workspace settings. [Plugin installation reference](https://cursor.com/docs/plugins)
 
-> For a repair shop, write three unbranded customer questions. Show me how to distinguish a recommendation from a passing mention.
+### GitHub Copilot in VS Code
 
-### Maya Workout Coach
+Extract the ZIP. Copy the individual folders inside `skills/` into `.github/skills/` in a private project, preserving any existing files. Keep the license with the copy. Start a fresh agent session. [Supported skill locations](https://code.visualstudio.com/docs/agents/reference/agent-skills-reference)
 
-Open [Maya Workout Coach in Grok Bot](https://x.ai/bot/CpNzy9hF3UpM4k4B9qlqL).
+### Gemini Apps
 
-> I have 15 minutes and no equipment. Plan a beginner home workout with a warm-up and cool-down, one step at a time.
-> Plan a gentle seated mobility routine for 10 minutes.
+Extract the ZIP. On the Gemini Skills page, choose **Create → Upload** and select one skill’s `SKILL.md` at a time. Review the instructions and save. [Gemini skill import guide](https://support.google.com/gemini/answer/18977944)
 
-### Renovation Cost Calculator
+## Try the skills
 
-> My floor is 5 by 8 feet. Allow 10% waste. Packs cover 12 square feet and cost CAD 35 each. What is the materials subtotal?
+Use fictional or redacted examples. These expected outcomes are checks you can run after installation. Change one fact and ask what changed.
 
-### Flight Delay Detective
+| Skill | Prompt | What to look for |
+| --- | --- | --- |
+| [AI Visibility Checker](skills/ai-visibility/SKILL.md) | A Calgary plumber was recommended once, mentioned once and one query timed out. How should I score that? | One of two usable answers recommended the shop. Retry the timeout. |
+| [Review Reply Manager](skills/reviews/SKILL.md) | A customer liked the repair but called twice for an update. Draft a reply and one dispatch improvement. | An editable public reply and a measurable change for the next shift. |
+| [Missed Revenue Calculator](skills/missed-calls/SKILL.md) | Twelve distinct unbooked leads have a 25% paid conversion rate. I have two spare slots at CAD 250 each. Estimate sales. | Three expected jobs before capacity, capped at two jobs and CAD 500. |
+| [Renovation Cost Calculator](skills/renovation/SKILL.md) | My floor is 5 by 8 feet. Allow 10% waste. Packs cover 12 square feet and cost CAD 35 each. What should I order? | Four packs cost CAD 140. Increase the length to 9 feet and it becomes five packs. |
+| [Find My Money](skills/find-my-money/SKILL.md) | Two reminders refer to the same CAD 260 travel credit. I spent CAD 45 after the last statement. What should I check? | An estimated CAD 215 balance if the original credit was unused and partial use is allowed. |
+| [Flight Delay Detective](skills/flight-delay/SKILL.md) | Arrival was due Friday at 22:00 and logged Saturday at 01:45 in the same time zone and offset. What was the delay? | Three hours and 45 minutes, without inferring eligibility for compensation. |
+| [Maya Workout Coach](skills/maya/SKILL.md) | I have three minutes for intervals after warm-up. How many 30-second rounds with 15 seconds between rounds fit? | At most four rounds in 165 seconds. Rest longer if needed. |
+| [Personal Sound Studio](skills/sound-studio/SKILL.md) | Write a seven-minute listening plan with six minutes of rain followed by quiet. Leave out fades and loops. | Six minutes of rain and a minute of silence in a written plan. |
+| [Vibe Coding Mentor](skills/vibe-coding/SKILL.md) | My appointment preview keeps the old date after I clear the field. Give me a test to reproduce and check the fix. | Steps to expose the stale date and verify recovery after a valid date is entered. |
+| [Hockey Card Scout](skills/hockey-scout/SKILL.md) | Pick two forwards and a defender for the highest total score. Forwards score 87, 84 and 90. Defenders score 83 and 86. Each can play once. | 90 + 87 + 86 gives 263 practice points. |
 
-> My arrival was scheduled for 22:40 and recorded at 01:15 the next day, both UTC−05. Reconstruct the delay and draft one question for the airline.
+## Scope and limits
 
-### Missed Revenue Calculator
+Use anonymous text. AI Visibility Checker and Review Reply Manager can use public web search only when requested and supported by the host. No AO account, API key or payment is needed. The plugin cannot access private accounts, post responses, send messages, monitor a business or operate devices.
 
-> Eight distinct enquiries remain unbooked. At 25% paid conversion I can fit one more job. What is the estimated contribution at CAD 240 per job, CAD 90 variable cost and CAD 65 extra coverage?
+Check dates, arithmetic and assumptions before relying on a result. Consult a qualified professional for individualized legal, financial or medical decisions. The workout and listening skills produce written plans. They cannot monitor movement, play sound or run a timer.
 
-### Review Reply Manager
-
-> A customer said the repair was good but they had to call twice for an update. Draft a short reply and suggest one service change.
-
-### Vibe Coding Mentor
-
-> My appointment preview still shows a date after I clear the field. Give me a test to reproduce the problem and check a fix.
-
-### Personal Sound Studio
-
-> Write a seven-minute listening plan with six minutes of rain followed by quiet. Leave out fades and loops.
-
-### Hockey Card Scout
-
-> Pick two forwards and a defender to maximize practice points. The forwards score 87, 84 and 90. The defenders score 83 and 86. Each skater may play once.
-
-## Help and corrections
-
-If the wrong skill starts, check that the plugin is enabled, specify the exact skill name and try a new chat. Ask for calculations in small steps, then type a corrected measurement or count. For an unresolved problem or security concern, email hello@aoapps.io or [contact AO support](https://aoapps.io/contact). Include the skill name, expected behaviour and a fictional example. Never send customer records, private conversations, passwords or access keys. The contact form is a separate website. Nothing is sent to support by this plugin.
-
-## Publisher and license
-
-**AO Apps by Dallas Mayne**
-
-Read the [license](https://github.com/Dally443/ao-bots/blob/main/LICENSE) for the terms covering the plugin, including business use and restrictions on resale and white-label distribution.
+[Get support](SUPPORT.md) · [Contact AO Apps](mailto:hello@aoapps.io)

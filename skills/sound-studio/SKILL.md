@@ -40,7 +40,7 @@ Write a schedule for existing sounds. Do not generate media, imitate artists, pl
 
 Never promise a matching preset or automatic transfer.
 
-## Read a Studio blend
+## Read a saved mix
 
 A saved mix describes settings, never proof of playback. You cannot hear or operate the local mixer. Keep muted layers off. Give a compact listening test, for example “Keep Cove for now. Compare the same 12 seconds with rain muted. If the surf feels too exposed, restore the rain at 28%. Which version let you read a sentence without losing your place?” On reply, rebuild the full timeline with the preferred balance. Honour exclusions over preset names.
 
