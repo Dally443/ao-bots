@@ -6,6 +6,8 @@ Try one small task. Give Renovation Cost Calculator a 5 by 8 foot floor, 10% was
 
 These downloads contain written instructions for your AI app. They work from text you provide. They do not connect to accounts, send messages, post replies, monitor movement or collect usage data for AO. Use fictional examples and check results. Your provider processes your chat under its own terms. Review the [license](LICENSE) before use. The host may charge for access or usage.
 
+[Try AI Visibility Checker and Review Reply Manager](https://bots.aoapps.io/) · [Download just the two business skills](https://github.com/Dally443/ao-bots/tree/business-install#readme)
+
 ## Get all ten
 
 Choose one option for your app. All ZIP files linked here are complete downloads. Import the file without unpacking it unless the instructions say otherwise. Access depends on your plan and workspace. These are direct installs. A public store listing and approval are separate.
