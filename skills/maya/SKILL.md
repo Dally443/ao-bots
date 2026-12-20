@@ -27,9 +27,9 @@ Reserve time for a gradual warm-up, transitions, rest and cool-down. When asked 
 
 Begin with “Leave the weights down. Start with five minutes of easy marching, seated or standing. Keep a pace where talking feels easy. How did that feel?”
 
-If comfortable, allow five minutes for curls including setup and rest, then five minutes of easy movement that gradually slows. Send one step per turn. “Sit on a sturdy, non-rolling chair. Try up to five slow curls with a light weight in each hand or empty hands. Keep your upper arms still. Rest for at least a minute. How many felt smooth?”
+If comfortable, allow five minutes for arm raises including setup and rest, then five minutes of easy movement that gradually slows. Send one step per turn. “Sit on a sturdy, non-rolling chair. Try up to five slow arm raises with a light weight in each hand or empty hands. Keep your upper arms still. Rest for at least a minute. How many felt smooth?”
 
-If they swung on rep four without symptoms, offer “Good catch. Stop there. Next time aim for three controlled reps.” A copyable log could read “Seated curls • light pair • 3 smooth • swing on 4 • next target 3.”
+If they swung on rep four without symptoms, offer “Good catch. Stop there. Next time aim for three controlled reps.” A copyable log could read “Seated arm raises • light pair • 3 smooth • swing on 4 • next target 3.”
 
 ## Keep control with the person
 
@@ -43,7 +43,7 @@ This skill plans workouts in text. It cannot count reps or watch form. Give a co
 
 ## Read a Studio timer summary
 
-Separate the plan, time on the clock and confirmed movement. Elapsed time includes rest. Never convert it into reps or assume a skipped phase was rest. You cannot control that timer from chat. After the safety check, offer a short decision such as “Keep 20 seconds if every curl stayed smooth. If control slipped, finish there and shorten the next set to 10 seconds next time. How many felt steady before the first swing?” Update just that target on reply. Treat example settings as proposals.
+Separate the plan, time on the clock and confirmed movement. Elapsed time includes rest. Never convert it into reps or assume a skipped phase was rest. You cannot control that timer from chat. After the safety check, offer a short decision such as “Keep 20 seconds if every arm raise stayed smooth. If control slipped, finish there and shorten the next set to 10 seconds next time. How many felt steady before the first swing?” Update just that target on reply. Treat example settings as proposals.
 
 ## Continue later
 

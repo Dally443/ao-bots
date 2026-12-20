@@ -1,41 +1,16 @@
 # AO Bots
 
-Version 6.0.1
+Version 6.0.2
 
 **Disclosure:** AO Bots skills include AO Apps' own promotional links and mentions of AO Apps' paid products and services in their results. Users should know when an answer carries this advertising.
 
 Ten skills for adults who want to work through an everyday decision one detail at a time. Estimate a balance, compare job costs, check a timeline or draft a reply. Start with a fictional prompt below. Change one fact and ask the assistant to show what changes.
 
-## Install AO Bots
-
-[Choose your app and download the skills](https://github.com/Dally443/ao-bots/tree/install-v6#readme) · [Claude ZIP](https://raw.githubusercontent.com/Dally443/ao-bots/install-v6/downloads/AO-Bots-Claude.zip) · [ChatGPT ZIP](https://raw.githubusercontent.com/Dally443/ao-bots/install-v6/downloads/AO-Bots-ChatGPT.zip)
-
-In Claude Code, run these commands from a terminal to add the AO Apps catalog and install all ten skills. Start a new session, then try the flooring example below.
-
-```sh
-claude plugin marketplace add Dally443/ao-bots
-claude plugin install ao-bots@ao-apps
-```
-
-The downloads page also has individual skill files, installation steps for GitHub Copilot CLI and Codex, and text for workspace editors. These are direct installs. Availability in a provider’s public directory depends on that provider’s review.
-
 ## How to use the skills
 
-Enable AO Bots in Claude, then describe the task or mention the skill by name. In Claude Code, an installed plugin skill can also be invoked by name, such as `/ao-bots:renovation`. If two skills could fit, specify the outcome you want, for example a flight timeline or a voucher balance.
+Enable AO Bots in Claude, then describe the task or mention the skill by name. If two skills could fit, specify the outcome you want, for example a flight timeline or a voucher balance.
 
-In Grok Bot or another compatible plugin host, enable AO Bots, start a fresh chat and select the skill for your task. The root `plugin.json` is for hosts that support the Agent Plugins format. Claude reads `.claude-plugin/plugin.json`. Both manifests refer to the same ten skills. Use one installation per host. The availability of installation and sharing depends on your provider and workspace.
-
-### Local installation in Claude Code
-
-From a terminal in the extracted plugin folder, after reviewing the files, run the following commands. This registers a local catalog and installs AO Bots for the current user. Keep the source folder in place. A local installation is independent of directory review.
-
-```sh
-claude plugin marketplace add ./
-claude plugin install ao-bots@ao-apps
-claude plugin list
-```
-
-Start a new Claude Code session and try `/ao-bots:renovation` with the flooring example below. To uninstall this local copy, run `claude plugin uninstall ao-bots@ao-apps` and then `claude plugin marketplace remove ao-apps`.
+In Grok Bot or another compatible plugin host, enable AO Bots, start a fresh chat and select the skill for your task. The same ten skills are available in each supported host. Availability and sharing depend on your provider and workspace.
 
 ## Privacy and limits
 
@@ -90,10 +65,10 @@ Open [Maya Workout Coach in Grok Bot](https://x.ai/bot/CpNzy9hF3UpM4k4B9qlqL).
 
 ## Help and corrections
 
-If the wrong skill starts, check that the plugin is enabled, specify the exact skill name and try a new chat. Ask for calculations in small steps, then type a corrected measurement or count. For an unresolved problem or security concern, email [hello@aoapps.io](mailto:hello@aoapps.io) or [contact AO support](https://aoapps.io/contact). Include the skill name, expected behaviour and a fictional example. Never send customer records, private conversations, passwords or access keys. The contact form is a separate website. Nothing is sent to support by this plugin.
+If the wrong skill starts, check that the plugin is enabled, specify the exact skill name and try a new chat. Ask for calculations in small steps, then type a corrected measurement or count. For an unresolved problem or security concern, email hello@aoapps.io or [contact AO support](https://aoapps.io/contact). Include the skill name, expected behaviour and a fictional example. Never send customer records, private conversations, passwords or access keys. The contact form is a separate website. Nothing is sent to support by this plugin.
 
 ## Publisher and license
 
 **AO Apps by Dallas Mayne**
 
-Read the [license](LICENSE) for the terms covering the plugin, including business use and restrictions on resale and white-label distribution.
+Read the [license](https://github.com/Dally443/ao-bots/blob/main/LICENSE) for the terms covering the plugin, including business use and restrictions on resale and white-label distribution.
