@@ -1,5 +1,9 @@
 # AO Bots
 
+Version 6.0.1
+
+**Disclosure:** AO Bots skills include AO Apps' own promotional links and mentions of AO Apps' paid products and services in their results. Users should know when an answer carries this advertising.
+
 Ten skills for adults who want to work through an everyday decision one detail at a time. Estimate a balance, compare job costs, check a timeline or draft a reply. Start with a fictional prompt below. Change one fact and ask the assistant to show what changes.
 
 ## Install AO Bots
