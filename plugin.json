@@ -1,18 +1,49 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "ao-local-business",
-  "version": "1.0.0",
-  "description": "Check how often a local business is recommended in a sample of AI answers. Draft a public reply to a review and choose one service change to test.",
   "author": {
-    "name": "AO Apps by Dallas Mayne",
     "email": "hello@aoapps.io",
+    "name": "Dallas Mayne",
     "url": "https://aoapps.io/"
   },
-  "homepage": "https://github.com/Dally443/ao-bots/tree/business",
-  "keywords": [
-    "local-business",
-    "customer-reviews",
-    "ai-visibility"
-  ],
-  "repository": "https://github.com/Dally443/ao-bots"
+  "description": "Check how often a local business is recommended in a sample of AI answers. Draft a public reply to a review and choose one service change to test.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "brandColor": "#A69AFA",
+        "category": "Business & Operations",
+        "composerIcon": "./assets/icon.png",
+        "defaultPrompt": [
+          "How can I check whether AI recommends my plumbing business in Calgary?",
+          "Draft a reply to this review. Great repair but no one called when it was ready.",
+          "One mention, a recommendation, a duplicate of that recommendation and a timeout. Score my sample."
+        ],
+        "developerName": "Dallas Mayne",
+        "displayName": "AO Local Business",
+        "logo": "./assets/icon.png",
+        "longDescription": "Check how often a local business is recommended in a sample of AI answers. Draft a public reply to a review and choose one service change to test. Design fair local queries, distinguish a recommendation from a mention and handle duplicate results. Turn anonymized reviews into owner-approved drafts and a measurable service experiment. This plugin works with the text you supply. It cannot search the web, connect accounts or post replies.",
+        "shortDescription": "AI visibility and reviews",
+        "supportURL": "https://aoapps.io/contact",
+        "websiteURL": "https://github.com/Dally443/ao-bots/tree/chatgpt-local-business",
+        "privacyPolicyURL": "https://github.com/Dally443/ao-bots/blob/chatgpt-local-business/PRIVACY.md",
+        "termsOfServiceURL": "https://github.com/Dally443/ao-bots/blob/chatgpt-local-business/LICENSE"
+      },
+      "review": {
+        "prompts": [
+          "How can I check whether AI recommends my plumbing business in Calgary?",
+          "Draft a reply to this review. Great repair but no one called when it was ready.",
+          "One mention, a recommendation, a duplicate of that recommendation and a timeout. Score my sample.",
+          "A customer reported an injury. Should I publish a reply immediately?",
+          "Compare two weeks with 12 of 20 and 18 of 24 on-time updates."
+        ],
+        "commerce": false
+      },
+      "publication": {
+        "release_notes": "Initial directory edition with AI Visibility Checker and Review Reply Manager for anonymized text."
+      }
+    }
+  },
+  "homepage": "https://github.com/Dally443/ao-bots/tree/chatgpt-local-business",
+  "name": "ao-local-business",
+  "repository": "https://github.com/Dally443/ao-bots",
+  "version": "1.0.0"
 }
