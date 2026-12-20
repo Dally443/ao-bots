@@ -8,17 +8,21 @@
 @media(max-width:780px){.cards,.dual{grid-template-columns:1fr}.hero{padding:33px 0 9px}.cards{gap:16px}header{padding-bottom:84px}.box,section.more{margin-top:16px}.more{padding:22px}.actions>*{flex:auto}.actions a{text-align:center}.demo{margin:16px 0 12px;padding:14px}.picker{display:grid;grid-template-columns:1fr 1fr}.picker button{padding:11px 4px}footer{gap:4px}.setup{padding:14px}.demo select{font-size:16px;padding:8px 5px}.mark{font-size:18px;gap:9px}.mark svg{width:45px}.pill{padding:9px}.row{gap:9px}nav{gap:5px}.box{padding:18px}h1{font-size:clamp(36px,9vw,50px)}}
 .launch{display:flex;flex-wrap:wrap;gap:9px;margin-top:17px}.launch a{flex:1 1 auto;font-size:15px;padding:11px 10px}.launch a.secondary{background:white;color:#393061;border:1px solid #bcb5d4}.launch a.secondary:hover{background:#f7f5ff;filter:none}.teal~.launch a.secondary{color:#184d49;border-color:#a4cac1}.launch a:focus-visible{outline-offset:2px}.allbots{font-size:14px;color:#d6d4fa;display:inline-block;margin-top:16px;font-weight:600}.actions .secondary{color:#29215f;background:white;border:1px solid #c0bbdc}.hero .lead{max-width:695px;color:#dddced;font-size:clamp(17px,1.65vw,20px)}.hero{padding-bottom:4px}.hero .allbots{min-height:38px}
 @media(max-width:385px){.launch a{font-size:14px;padding:11px 8px}}@media(max-width:345px){.launch{display:grid;grid-template-columns:1fr 1fr}}
+ .jump{display:flex;align-items:center;flex-wrap:wrap;gap:10px 24px;margin:22px 0 15px}.jump a{color:#dedafc;font-weight:600;font-size:15px;min-height:44px;display:inline-flex;align-items:center}.jump .cta{background:#ede9ff;color:#29215f;padding:13px 17px}.jump a:hover{text-decoration:underline}
+#business{display:grid;grid-template-columns:1.3fr 1fr;align-items:center;gap:30px;padding:clamp(20px,3.8vw,42px)}.more .label{color:#a9e6d7;letter-spacing:.075em;margin:0 0 12px}.offer{padding:22px 25px;border-radius:16px;background:#282846}.offer h3{font-size:26px}.offer a{display:flex;text-align:center;align-items:center;justify-content:center}.offer #compare{color:#dbd7ff;font-size:15px;margin-top:5px;min-height:42px}.offer .fine{margin-top:12px}.more p{margin:10px 0 14px}#workshop .dual{gap:15px;margin:22px 0 3px}.exercise{padding:22px;border-radius:16px;background:#f5f4fb;display:flex;flex-direction:column;align-items:flex-start}.exercise:last-child{background:#ecf8f4}.exercise:last-child button{background:#155c55}.exercise p{margin:10px 0;font-size:15px;color:#404358}.exercise .prompt{font-size:16px;color:#22243a;font-weight:550;flex:1;margin-bottom:17px}#copied{min-height:28px;color:#155c55;font-size:14px}#workshop .fine{margin-top:12px}.actions a:not(.cta){min-height:44px}#chatgpt{scroll-margin-top:22px}
+@media(max-width:780px){.hero{padding-bottom:16px}.jump{gap:6px 18px;margin-bottom:4px}.jump .cta{width:100%}.jump a{font-size:14px}#business{grid-template-columns:1fr;gap:16px}.offer{padding:18px}.more p.fine{margin-bottom:0}.exercise{padding:16px}}
 </style></head>
 <body>
-<header><div class="wrap"><nav><a href="https://aoapps.io/" class="mark" aria-label="AO Apps home"><svg viewBox="0 0 480 240" fill="none" stroke="currentColor" stroke-width="14" aria-hidden="true"><polyline points="28,214 124,24 220,214"/><circle cx="358" cy="120" r="94"/></svg><span>AO Bots</span></a><a class="pill" href="#install">Get the bots ↓</a></nav>
-<div class="hero"><p class="label">For local businesses</p><h1>Does AI recommend you?<br>What do your reviews say?</h1><p class="lead">Open either bot on Poe, add all ten skills in Claude, or try the examples here. Your provider’s plan and usage limits apply.</p><a class="allbots" href="https://aoapps.io/bots">Browse all ten AO Bots →</a></div></div></header>
+<header><div class="wrap"><nav><a href="https://aoapps.io/" class="mark" aria-label="AO Apps home"><svg viewBox="0 0 480 240" fill="none" stroke="currentColor" stroke-width="14" aria-hidden="true"><polyline points="28,214 124,24 220,214"/><circle cx="358" cy="120" r="94"/></svg><span>AO Bots</span></a><a class="pill" href="#install">All platforms ↓</a></nav>
+<div class="hero"><p class="label">For local businesses</p><h1>Does AI recommend you?<br>What do your reviews say?</h1><p class="lead">Try the examples below, then run a free check for your business or draft a response to a customer.</p>
+<div class="jump"><a class="cta" href="#chatgpt">Use both in ChatGPT ↓</a><a href="#business">See the 7-day trial</a><a href="#workshop">Contractor workshop</a></div></div></div></header>
 <main class="wrap">
 <noscript><p class="box">Enable JavaScript to change the examples, or <a href="https://github.com/Dally443/ao-bots/tree/business-install#readme">get all eight setup guides</a>.</p></noscript>
 <div class="cards">
 <article id="visibility"><div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10l2 2 4-4"/></svg>01 &nbsp;•&nbsp; Discovery</div>
 <h2>AI Visibility Checker</h2><p>Separate a genuine recommendation from a passing mention. Count each independent answer once.</p>
 <div class="launch"><a class="cta" target="_blank" rel="noopener noreferrer" href="https://poe.com/AO-AIVisibility" aria-label="Open AI Visibility Checker on Poe">Open on Poe</a><a class="cta secondary" target="_blank" rel="noopener noreferrer" href="https://claude.ai/customize/plugins/id/736ce630-ec26-4d7e-8044-03fb79068c51%40anthropic-plugin-directory?via=directory" aria-label="Add all ten AO Bots in Claude, including AI Visibility Checker">Add to Claude</a></div>
-<div class="demo"><h3>Try three sample answers</h3><p class="muted">Fictional test for a Calgary plumber. Change an outcome to see what counts.</p>
+<div class="demo"><h3>Try three sample answers</h3><p class="muted">Fictional Calgary plumber. Change a result to see how a mention differs from a recommendation.</p>
 <div id="scores" style="margin-top:13px"></div>
 <div class="result" aria-live="polite"><strong id="score">1 of 2 usable answers recommended you</strong><p id="note">One answer was unavailable.</p></div></div>
 <a class="cta" href="https://recomendr.com/free-check?utm_source=ao_bots&amp;utm_medium=referral&amp;utm_campaign=local_business&amp;utm_content=visibility">Run a free check on Recomendr</a>
@@ -28,18 +32,42 @@
 <div class="launch"><a class="cta" target="_blank" rel="noopener noreferrer" href="https://poe.com/AO-ReviewReply" aria-label="Open Review Reply Manager on Poe">Open on Poe</a><a class="cta secondary" target="_blank" rel="noopener noreferrer" href="https://claude.ai/customize/plugins/id/736ce630-ec26-4d7e-8044-03fb79068c51%40anthropic-plugin-directory?via=directory" aria-label="Add all ten AO Bots in Claude, including Review Reply Manager">Add to Claude</a></div>
 <div class="demo"><h3>Try a fictional review</h3>
 <label>Topic <select id="topic"><option>Late update</option><option>Great service</option><option>Bill disputed</option><option>Safety concern</option></select></label>
-<p id="case">“Great repair, but we had no idea when the car would be ready.”</p>
-<div class="result" aria-live="polite"><strong id="kind">Suggested reply</strong><p id="reply">Thank you for the kind words about the repair. We’re sorry you were left waiting for an update. Please call the shop so we can look into what happened.</p><p id="fix"></p></div></div>
+<p id="case">“The leak is fixed. We waited two hours and nobody called.”</p>
+<div class="result" aria-live="polite"><strong id="kind">Suggested reply</strong><p id="reply">We’re glad the leak is fixed. We’re sorry you waited two hours without an update. Could you contact our office privately so we can review the delay?</p><p id="fix"></p></div></div>
 <a class="cta" href="https://merciloop.com/tools/review-reply-writer?utm_source=ao_bots&amp;utm_medium=referral&amp;utm_campaign=local_business&amp;utm_content=reviews">Draft a reply on Merciloop</a>
 <a class="get" data-role="reviews" href="#install">Other ways to draft replies ↓</a></article></div>
-<section class="box" id="install"><p class="label">Eight platforms</p><h2>Choose your assistant</h2><p class="muted">Select your app for a direct link, a download or setup instructions. If you have all ten AO Bots, these two are included.</p>
+<section class="more" id="business">
+<div><p class="label">Optional paid service · Towntide bundle</p>
+<h2>Keep checking every week.</h2>
+<p>Recomendr Pro checks whether OpenAI web search recommends your business and shows you what to fix. Merciloop Pro requests honest Google reviews by text or email and can send one reminder.</p>
+<p class="fine">These two AO apps share a business profile. The bots above are free to download separately. Your AI provider’s limits apply.</p>
+</div>
+<div class="offer"><h3>7 days free</h3><p>Then <strong>US$44/month</strong> plus applicable tax. Regional prices vary.</p>
+<a class="cta" id="offer" href="https://recomendr.com/signup?plan=bundle&amp;utm_source=ao_bots&amp;utm_medium=referral&amp;utm_campaign=local_business&amp;utm_content=bundle">Start the bundle trial →</a>
+<p class="fine">Card required. Cancel before day 8 to avoid the first charge. Renews monthly until cancelled.</p>
+<a id="compare" href="https://recomendr.com/pricing?utm_source=ao_bots&amp;utm_medium=referral&amp;utm_campaign=local_business&amp;utm_content=compare">Compare plans</a></div></section>
+<section class="box" id="install"><div id="chatgpt"></div><p class="label">Eight platforms</p><h2>Choose your assistant</h2><p class="muted">Both tools come in one AO Local Business plugin for ChatGPT. Already have <a href="https://aoapps.io/bots">all ten AO Bots</a>? You have these two.</p>
 <div id="providers" class="picker" role="group" aria-label="Choose your assistant"></div>
 <div class="setup" id="directions"><h3 id="platform">Setup</h3><p id="steps"></p><div id="download" class="actions"></div></div>
 <details id="copyarea"><summary>Copy the instructions for one bot</summary><div class="actions"><select id="role" aria-label="Select a bot"><option value="ai-visibility">AI Visibility Checker</option><option value="reviews">Review Reply Manager</option></select><button id="copy">Copy instructions</button></div><p class="foot" id="description"></p><textarea readonly aria-label="Instructions" id="text"></textarea><p aria-live="polite" class="fine" id="status"></p></details>
 <p class="fine muted">Poe opens an individual bot. The Claude directory includes all ten skills and may show AO product links. Other setup options depend on your account. The examples above run in this browser. Your AI provider processes anything you paste into its chat. Use anonymous examples and check drafts before sharing.</p>
 </section>
-<section class="more" id="business"><h2>Track the next week, too.</h2><p>Recomendr checks how often OpenAI web search answers recommend your business. Merciloop helps you ask customers for honest reviews. Both are AO products. Results can vary across assistants and settings.</p>
-<div class="actions"><a class="cta" id="offer" href="https://recomendr.com/pricing?utm_source=ao_bots&amp;utm_medium=referral&amp;utm_campaign=local_business&amp;utm_content=compare">Compare monthly plans</a><a class="cta alt" href="mailto:hello@aoapps.io?subject=AO%20Bots%20agency%20demo">Ask for an agency demo</a></div>
-<p class="fine">US monthly bundle $44 plus applicable tax. Seven-day trial with a card. Cancel before day eight to avoid the first charge. Regional prices vary.</p></section>
-<footer><span>AO Apps by Dallas Mayne</span><div class="row"><a href="https://github.com/Dally443/ao-bots/tree/business">Source</a><a href="https://github.com/Dally443/ao-bots/blob/business/LICENSE">License</a><a href="mailto:hello@aoapps.io">Help</a><a href="https://aoapps.io">AO Apps</a></div></footer></main>
+
+<section id="workshop" class="box">
+<p class="label">10-minute workshop · Plumbing &amp; HVAC</p>
+<h2>Would a homeowner find your business?</h2>
+<p class="muted">Try this exercise with your team. Use the fictional examples below or bring a public service description and a review with personal details removed.</p>
+<div class="dual">
+<div class="exercise"><strong>01 &nbsp; / &nbsp; Check a service claim</strong>
+<p>Ask AI Visibility Checker for three questions. Test them separately in fresh chats. Confirm the location, ignore repeated answers and flag any service the shop does not offer.</p>
+<p class="prompt" id="ask1">I run a plumbing shop in Denver. Give me three unbranded questions a homeowner might ask about plumbers, water heater replacement and written estimates.</p>
+<button data-copy="ask1">Copy visibility prompt</button></div>
+<div class="exercise"><strong>02 &nbsp; / &nbsp; Fix the next callback</strong>
+<p>Ask Review Reply Manager to draft a reply. Pick a time for dispatch to update the next customer. Count how often those calls happen on time over the next week.</p>
+<p class="prompt" id="ask2">A fictional HVAC review says “The heat is back, but nobody called when the technician was delayed.” Draft a short reply and one measurable change for dispatch.</p>
+<button data-copy="ask2">Copy review prompt</button></div></div>
+<p id="copied" role="status"></p>
+<div class="actions"><a class="cta" id="demo" href="mailto:hello@aoapps.io?subject=AO%20contractor%20workshop&amp;body=I%20would%20like%20to%20discuss%20a%2010-minute%20workshop%20for%20my%20team.%20Our%20trade%20is%20">Ask about a team demo</a><a href="#visibility">Try the examples ↑</a><a href="#business">See weekly monitoring ↑</a></div>
+<p class="fine muted">Hosts can email hello@aoapps.io. You keep your client list. Please leave customer information out of your email.</p></section>
+<footer><span>AO Apps by Dallas Mayne</span><div class="row"><a href="https://github.com/Dally443/ao-bots/tree/business">Source</a><a href="https://aoapps.io/bots">All ten AO Bots</a><a href="https://github.com/Dally443/ao-bots/blob/business/LICENSE">License</a><a href="mailto:hello@aoapps.io">Help</a><a href="https://aoapps.io">AO Apps</a></div></footer></main>
 <script src="/bots.js"></script></body></html>

@@ -26,7 +26,7 @@ function score(){
 }
 $('scores').onchange=score;score();
 const cases=[
- [$('case').textContent,$('reply').textContent,'Have the adviser agree on a time to call. Count how many promised updates happen on time.'],
+ [$('case').textContent,$('reply').textContent,'Have dispatch agree on a callback time. Count how many promised updates happen on time.'],
  ['“They explained the repair clearly and called right on time.”','Thanks for taking the time to tell us. We’re glad the explanation and the call made the repair easier to plan around.','Ask the team which part of the explanation helped. Try the same approach on the next five repairs.'],
  ['“The total was more than I expected.”','We’re sorry the total came as a surprise. Please contact the shop privately so we can compare the estimate and invoice with you.','Review the quote and approvals privately. Check next week how often changes have documented approval.'],
  ['“I’m worried the repair may be unsafe.”','Ask the owner to review the concern immediately and contact the appropriate safety lead. Keep details private.','Check for an unresolved risk before drafting any public response.']
@@ -34,7 +34,7 @@ const cases=[
 function reply(){const i=$('topic').selectedIndex;['case','reply','fix'].forEach((k,j)=>$(k).textContent=cases[i][j]);$('kind').textContent=i===3?'Hold for owner review':'Suggested reply'}
 $('topic').onchange=reply;reply();
 const providers=[
- ['ChatGPT','On the web, open Plugins and select Add ZIP file. Choose the intact file, confirm both skills and enable the plugin if your account allows it.','https://chatgpt.com/plugins','ChatGPT'],
+ ['ChatGPT','Download the ZIP below. Open Plugins in ChatGPT on the web, choose Add ZIP file, then select the intact ZIP. Choose AO Local Business in a new chat. If uploads are unavailable, copy one set of instructions below and paste it into a new chat.','https://chatgpt.com/plugins','ChatGPT'],
  ['Claude','Open AO Bots in the Claude directory to add all ten skills. For just the two business skills, use the ZIP in Plugins → Add → Upload plugin instead. Choose one option to avoid duplicates.','https://claude.ai/customize/plugins/id/736ce630-ec26-4d7e-8044-03fb79068c51%40anthropic-plugin-directory?via=directory','Claude'],
  ['Grok Bot','Create one personal Bot per role. Give it the selected name and send the setup below to that Bot. Confirm the instructions are saved for that Bot alone.','https://docs.grok.com/grok-bot/bots','copy'],
  ['Poe','Open the ready-to-use bot you want. Sign in if Poe asks. Check the points cost before sending a message. For your own copy, use the optional instructions below.','https://poe.com/AO-AIVisibility','poe'],
@@ -61,7 +61,7 @@ function choose(i){
   link('Two-skill ZIP ↓',zip+'AO-Local-Claude.zip','cta secondary');
  }else {
  if(mode==='single')for(const k of Object.keys(roles))link(roles[k].name+' ZIP ↓',zip+k+'.zip','cta');
- else if(mode!=='copy')link('Download both bots ↓',zip+'AO-Local-'+mode+'.zip','cta');
+ else if(mode!=='copy')link(i===0?'Download ChatGPT ZIP ↓':'Download both bots ↓',zip+'AO-Local-'+mode+'.zip','cta');
  link((i===2||i===6?'Setup guide':'Open '+name)+'',url);
  }
  $('copyarea').open=mode==='copy';change()
@@ -69,6 +69,24 @@ function choose(i){
 providers.forEach(([n],i)=>{const b=document.createElement('button');b.textContent=n;b.onclick=()=>choose(i);$('providers').append(b)});
 $('role').onchange=change;document.querySelectorAll('.get').forEach(a=>a.onclick=()=>{$('role').value=a.dataset.role;change()});
 $('copy').onclick=async()=>{const f=$('text');try{await navigator.clipboard.writeText(f.value);$('status').textContent='Copied. Paste into the setup for your selected assistant.'}catch{f.focus();f.select();$('status').textContent='Use your device’s Copy command on the selected instructions.'}};
-choose(3);
+choose(0);
+function openChatGPT(){
+ if(location.hash==='#chatgpt')choose(0);
+}
+window.addEventListener('hashchange',openChatGPT);
+document.querySelector('.jump [href="#chatgpt"]').addEventListener('click',()=>choose(0));
+document.querySelectorAll('button[data-copy]').forEach(button=>{
+ button.addEventListener('click',async()=>{
+ const para=$(button.dataset.copy);
+ try{
+  await navigator.clipboard.writeText(para.textContent);
+  $('copied').textContent=button.dataset.copy==='ask1'?'Visibility prompt copied. Paste it into AI Visibility Checker.':'Review prompt copied. Paste it into Review Reply Manager.';
+ }catch{
+  const range=document.createRange();range.selectNodeContents(para);
+  const selection=window.getSelection();selection.removeAllRanges();selection.addRange(range);
+  $('copied').textContent='Select Copy on your device to copy the highlighted prompt.';
+ }
+ });
+});
 
 })();
