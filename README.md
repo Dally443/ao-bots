@@ -1,33 +1,24 @@
 # AO Local Business
 
-**AI Visibility Checker** and **Review Reply Manager** by AO Apps by Dallas Mayne
+**AI Visibility Checker** helps you test how a business appears in AI answers. **Review Reply Manager** drafts a response to anonymized feedback and suggests one measurable change for your team.
 
-Use the two skills together to see what a prospective customer might hear about a local business and how the owner could respond to a review. The skills work from anonymous examples you type. They do not access review accounts, search the internet, confirm rankings, publish replies or request reviews.
+Choose your assistant below. These are direct imports or personal setups, subject to the host’s plan and permissions. They work on supplied examples, without a connection to your accounts. No public marketplace approval is implied. If you have the ten-skill AO Bots pack, you already have both roles.
 
-## Install
+| Assistant | Install or create your own copy |
+|---|---|
+| [ChatGPT](https://chatgpt.com/plugins) | Download [both skills in one plugin](https://raw.githubusercontent.com/Dally443/ao-bots/business-install/AO-Local-ChatGPT.zip). From Plugins on the web choose Add ZIP file. |
+| [Claude](https://claude.ai/) | In Plugins, choose Add and Upload plugin. Select [this two-skill ZIP](https://raw.githubusercontent.com/Dally443/ao-bots/business-install/AO-Local-Claude.zip). |
+| [Perplexity Computer](https://www.perplexity.ai/plugins) | Choose Add custom and upload [the plugin ZIP](https://raw.githubusercontent.com/Dally443/ao-bots/business-install/AO-Local-Perplexity.zip). You can also try importing the [plugin folder](https://github.com/Dally443/ao-bots/tree/business) and check both titles. |
+| [Gemini](https://gemini.google.com/) | On the web choose Customize → Skills → Create → Upload. Import [AI Visibility Checker](https://raw.githubusercontent.com/Dally443/ao-bots/business-install/ai-visibility.zip) and [Review Reply Manager](https://raw.githubusercontent.com/Dally443/ao-bots/business-install/reviews.zip) separately. |
+| [Microsoft 365 Copilot Cowork](https://learn.microsoft.com/en-us/copilot/cowork/cowork-customize) | Use Skills and upload [AI Visibility Checker](https://raw.githubusercontent.com/Dally443/ao-bots/business-install/ai-visibility.zip) and [Review Reply Manager](https://raw.githubusercontent.com/Dally443/ao-bots/business-install/reviews.zip) separately if allowed by your organization. |
+| [Grok Bot](https://docs.grok.com/grok-bot/bots) | Choose New Bot for each role. Set its title and ask it to save the instructions below as its reusable skill. Keep access private and check its scope. |
+| [Poe](https://poe.com/create_bot) | Make a private prompt bot per role. Select a base bot and paste one set of instructions in the prompt field. Check points and visibility first. |
+| [Mistral Vibe Work](https://docs.mistral.ai/vibe/work/web/skills) | Context → Skills → New Skill. Use one title, description and set of instructions at a time. |
 
-[Choose your platform](https://github.com/Dally443/ao-bots/tree/business-install#readme) for direct downloads and setup instructions. If using Perplexity Computer, choose Plugins → Add custom and import this exact GitHub branch or use the ZIP. Check that the preview lists two skills. For Claude, upload the Claude plugin ZIP from the downloads page. Only install one copy if your existing AO Bots package already includes these two skills.
+## Copy the instructions
 
-To install in Claude Code, download and unpack the Claude ZIP, enter the unpacked folder in a terminal, then run the following commands.
+[AI Visibility Checker](ai-visibility.txt) · [Review Reply Manager](reviews.txt)
 
-```sh
-claude plugin marketplace add ./
-claude plugin install ao-local-business@ao-local
-```
+Try the fictional prompts in the [plugin guide](https://github.com/Dally443/ao-bots/tree/business#try-the-skills). Keep customer records and private data out of chat. The provider handles your chat according to its own terms. Verify every draft before use. [License](LICENSE) · [Checksums](SHA256SUMS) · [Support](mailto:hello@aoapps.io)
 
-Keep that directory in place. Start a new chat and select the relevant skill. To remove this local install, run `claude plugin uninstall ao-local-business@ao-local` and then `claude plugin marketplace remove ao-local`.
-
-## Try the skills
-
-1. **Plan a fair test.** “Give me three questions a customer in Calgary might ask about finding a plumber. Keep the company name out.” Use the questions in fresh conversations under consistent settings.
-2. **Score actual answers.** “I have one verified recommendation, a duplicate copy of it, a mention without endorsement and one timeout. How many answers recommended us?” Expect one recommendation out of two usable answers. Change the mention to a confirmed recommendation and ask for an update.
-3. **Draft a reply.** “A customer said the repair was solid but they had no update about pickup. We can take calls at the shop. Write a short reply and one change for tomorrow.” Review the draft and verify the details yourself.
-4. **Find a pattern.** “Three distinct reviews for one week. Two mention delays and one praises the staff. Each has text. How can we measure a fix?” Expect the sample size and a measurable experiment.
-
-## Privacy and troubleshooting
-
-Use fictional or anonymized facts. Omit customer names, addresses, phone numbers, records and account details. This plugin contains instructions and a logo. It has no scripts, developer server, account connections, analytics or storage. Your AI provider processes conversations under its own terms. Check drafts, assumptions and results before relying on them. A small sample cannot establish how often all customers see your business.
-
-If a skill is missing, check your workspace permissions, confirm installation and open a fresh conversation. If a host cannot import a branch, use the direct ZIP for your app. For help, email [hello@aoapps.io](mailto:hello@aoapps.io) with your app, version and a fictional example.
-
-[Usage license](LICENSE) · [Support](https://aoapps.io/contact)
+AO Apps by Dallas Mayne
