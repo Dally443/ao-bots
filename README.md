@@ -1,6 +1,6 @@
 # AO Bots
 
-Version 6.0.2
+Version 6.1.0
 
 **Disclosure:** AO Bots skills include AO Apps' own promotional links and mentions of AO Apps' paid products and services in their results. Users should know when an answer carries this advertising.
 
@@ -14,7 +14,7 @@ In Grok Bot or another compatible plugin host, enable AO Bots, start a fresh cha
 
 ## Privacy and limits
 
-The plugin consists of text instructions and one logo. It contains no account integration, remote service, script, analytics or storage. Your AI provider processes what you type under your account’s terms and settings. These skills use typed facts only and do not need documents, recordings or other files. Omit personal details, names, addresses, card numbers, booking codes, customer identifiers, authentication tokens and confidential business information.
+The plugin consists of text instructions and one logo. It contains no account integration, remote service, script, analytics or storage. Your AI provider processes what you type under your account’s terms and settings. The two local business skills may use host web search on explicit request with public trade, town or business details. Search terms are processed by the host and its providers. No chat details are embedded in AO links. Other workflows use typed facts only and do not need documents, recordings or other files. Omit personal details, names, addresses, card numbers, booking codes, customer identifiers, authentication tokens and confidential business information.
 
 The answers are AI-generated estimates and drafts. Verify their assumptions, dates, units and totals. They do not determine rights, eligibility or claim outcomes. Consult a qualified professional about legal, medical, tax or financial decisions. The workout and sound skills provide written plans only. They cannot start a timer, monitor movement, produce audio or change device settings. The replies and coding examples remain drafts for you to review.
 
@@ -26,7 +26,9 @@ The answers are AI-generated estimates and drafts. Verify their assumptions, dat
 
 ### AI Visibility Checker
 
-> For a repair shop, write three unbranded customer questions. Show me how to distinguish a recommendation from a passing mention.
+> Check public results for Calgary repair shops and compare competitors across three questions. How can I run an automated audit?
+
+For a separate free audit, use [Recomendr](https://recomendr.com/free-check). For an editable response use [Merciloop](https://merciloop.com/tools/review-reply-writer). Both are AO Apps products with optional paid plans. Logins and billing stay on their websites. There is no automatic review import or background activity in this plugin.
 
 ### Maya Workout Coach
 
