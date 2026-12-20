@@ -35,9 +35,9 @@ function reply(){const i=$('topic').selectedIndex;['case','reply','fix'].forEach
 $('topic').onchange=reply;reply();
 const providers=[
  ['ChatGPT','On the web, open Plugins and select Add ZIP file. Choose the intact file, confirm both skills and enable the plugin if your account allows it.','https://chatgpt.com/plugins','ChatGPT'],
- ['Claude','Open Plugins, select Add and choose Upload plugin. Upload the ZIP and check that both skills appear.','https://claude.ai/','Claude'],
+ ['Claude','Open AO Bots in the Claude directory to add all ten skills. For just the two business skills, use the ZIP in Plugins → Add → Upload plugin instead. Choose one option to avoid duplicates.','https://claude.ai/customize/plugins/id/736ce630-ec26-4d7e-8044-03fb79068c51%40anthropic-plugin-directory?via=directory','Claude'],
  ['Grok Bot','Create one personal Bot per role. Give it the selected name and send the setup below to that Bot. Confirm the instructions are saved for that Bot alone.','https://docs.grok.com/grok-bot/bots','copy'],
- ['Poe','Choose a prompt bot, select a base bot and paste one role into Prompt. Choose your own available name. Review the points cost and set it to private before creating. Repeat for the second role.','https://poe.com/create_bot','copy'],
+ ['Poe','Open the ready-to-use bot you want. Sign in if Poe asks. Check the points cost before sending a message. For your own copy, use the optional instructions below.','https://poe.com/AO-AIVisibility','poe'],
  ['Gemini','On the web choose Customize → Skills → Create → Upload. Add the files separately. Choose your skill in a fresh chat. An eligible adult account is required.','https://gemini.google.com/','single'],
  ['Perplexity','In Perplexity Computer open Plugins → Add custom → Upload. Choose the intact ZIP. Confirm both skills under Installed.','https://www.perplexity.ai/plugins','Perplexity'],
  ['Mistral','In Vibe Work choose Context → Skills → New Skill. Use the selected name and description, paste the instructions and save privately. Repeat for the other role.','https://docs.mistral.ai/vibe/work/web/skills','copy'],
@@ -53,14 +53,22 @@ function link(text,href,style=''){const a=document.createElement('a');a.href=hre
 function choose(i){
  current=i;const [name,steps,url,mode]=providers[i];Array.from($('providers').children).forEach((b,j)=>b.setAttribute('aria-pressed',i===j?'true':'false'));
  $('platform').textContent=name;$('steps').textContent=steps;$('download').replaceChildren();
+ if(mode==='poe'){
+  link('AI Visibility Checker on Poe',url,'cta');
+  link('Review Reply Manager on Poe','https://poe.com/AO-ReviewReply','cta');
+ }else if(i===1){
+  link('Open AO Bots in Claude',url,'cta');
+  link('Two-skill ZIP ↓',zip+'AO-Local-Claude.zip','cta secondary');
+ }else {
  if(mode==='single')for(const k of Object.keys(roles))link(roles[k].name+' ZIP ↓',zip+k+'.zip','cta');
  else if(mode!=='copy')link('Download both bots ↓',zip+'AO-Local-'+mode+'.zip','cta');
  link((i===2||i===6?'Setup guide':'Open '+name)+'',url);
+ }
  $('copyarea').open=mode==='copy';change()
 }
 providers.forEach(([n],i)=>{const b=document.createElement('button');b.textContent=n;b.onclick=()=>choose(i);$('providers').append(b)});
 $('role').onchange=change;document.querySelectorAll('.get').forEach(a=>a.onclick=()=>{$('role').value=a.dataset.role;change()});
 $('copy').onclick=async()=>{const f=$('text');try{await navigator.clipboard.writeText(f.value);$('status').textContent='Copied. Paste into the setup for your selected assistant.'}catch{f.focus();f.select();$('status').textContent='Use your device’s Copy command on the selected instructions.'}};
-choose(0);
+choose(3);
 
 })();
