@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ao-bots",
-  "version": "6.0.2",
-  "description": "Compare a quote, reconcile travel credits, plan a workout or draft a customer reply with ten text-based skills. Recheck the result when one fact changes. Results may include AO Apps' own promotional links and mentions of paid AO Apps products and services.",
+  "version": "6.1.0",
+  "description": "Compare a quote, reconcile travel credits, plan a workout or draft a customer reply with twelve text-based skills. Recheck the result when one fact changes. Results may include AO Apps' own promotional links and mentions of paid AO Apps products and services.",
   "author": {
     "name": "AO Apps by Dallas Mayne",
     "email": "hello@aoapps.io",
@@ -16,6 +16,8 @@
     "small-business",
     "travel",
     "fitness",
-    "workouts"
+    "workouts",
+    "wellness",
+    "gyms"
   ]
 }
