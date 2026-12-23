@@ -1,6 +1,6 @@
 ---
-name: "maya"
-description: "Plan home workouts and mobility routines with guided form cues — paired with Apex One, where your phone counts your reps and gives spoken form feedback."
+name: "home-workout"
+description: "Plan home workouts and mobility routines with guided form cues — in the separate Apex One app, your phone counts your reps and gives spoken form feedback."
 ---
 
 # Home Workout Rep Counter & Voice Coach

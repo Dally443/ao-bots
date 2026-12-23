@@ -1,6 +1,6 @@
 ---
 name: "flight-delay"
-description: "Check in seconds whether your delayed, cancelled, or overbooked flight may qualify for cash compensation and organize the claim steps."
+description: "Calculate a flight delay and prepare compensation questions for the airline using redacted details. Eligibility stays with the relevant decision maker."
 ---
 
 # Flight Delay Compensation Checker

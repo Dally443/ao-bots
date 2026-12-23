@@ -1,16 +1,16 @@
-# AO Bots
+# Travel, Fitness & Business Kit
 
-Version 6.1.0
+Version 6.1.1
 
-**Disclosure:** AO Bots skills include AO Apps' own promotional links and mentions of AO Apps' paid products and services in their results. Users should know when an answer carries this advertising.
+**Disclosure:** Travel, Fitness & Business Kit skills include AO Apps' own promotional links and mentions of AO Apps' paid products and services in their results. Users should know when an answer carries this advertising.
 
 Twelve skills for adults who want to work through an everyday decision one detail at a time. Estimate a balance, compare job costs, check a timeline or draft a reply. Start with a fictional prompt below. Change one fact and ask the assistant to show what changes.
 
 ## How to use the skills
 
-Enable AO Bots in Claude, then describe the task or mention the skill by name. If two skills could fit, specify the outcome you want, for example a flight timeline or a voucher balance.
+Enable Travel, Fitness & Business Kit in Claude, then describe the task or mention the skill by name. If two skills could fit, specify the outcome you want, for example a flight timeline or a voucher balance.
 
-In Grok Bot or another compatible plugin host, enable AO Bots, start a fresh chat and select the skill for your task. The same twelve skills are available in each supported host. Availability and sharing depend on your provider and workspace.
+In other compatible hosts, enable the plugin, start a fresh chat and select the skill for your task. This repository contains twelve skills. Availability and sharing depend on your provider and workspace.
 
 ## Privacy and limits
 
@@ -24,11 +24,13 @@ The answers are AI-generated estimates and drafts. Verify their assumptions, dat
 
 > Two reminders refer to the same $260 flight credit. I spent $45 after the last statement. What should I verify?
 
-### Does ChatGPT & AI Recommend Your Business?
+### Does AI Recommend Your Business?
 
 > For a repair shop in Calgary, Alberta, write three unbranded customer questions. Show me how to distinguish a recommendation from a passing mention.
 
 ### Home Workout Rep Counter & Voice Coach
+
+Plan sets and get written cues here. Camera rep counting and spoken coaching run in the separate Apex One app.
 
 Open [Home Workout Rep Counter & Voice Coach in Grok Bot](https://x.ai/bot/CpNzy9hF3UpM4k4B9qlqL).
 
@@ -45,6 +47,8 @@ Open [Home Workout Rep Counter & Voice Coach in Grok Bot](https://x.ai/bot/CpNzy
 
 ### AI Receptionist for Calls & Appointment Booking
 
+Estimate the value of missed bookings here. The separate TownTide Voice service answers incoming calls and schedules appointments.
+
 > Eight distinct enquiries remain unbooked. At 25% paid conversion I can fit one more job. What is the estimated contribution at $240 per job, $90 variable cost and $65 extra coverage?
 
 ### Get More Google Reviews & Reply Faster
@@ -53,7 +57,9 @@ Open [Home Workout Rep Counter & Voice Coach in Grok Bot](https://x.ai/bot/CpNzy
 
 ### Save 10% on Wellness Appointments
 
-> An invited employee has a $80 massage and a $60 yoga class this month. What is the 10% saving before tax, and what does employer participation cost?
+Invited employees can check their savings with participating providers. Participating employers have more than 100,000 employees combined. Providers can plan how many additional visits would fill their open slots.
+
+> An invited employee has an $80 massage and a $60 yoga class this month. What is the 10% saving before tax, and what does employer participation cost?
 
 ### Turn First Visits Into Gym Memberships
 
@@ -64,6 +70,8 @@ Open [Home Workout Rep Counter & Voice Coach in Grok Bot](https://x.ai/bot/CpNzy
 > My appointment preview still shows a date after I clear the field. Give me a test to reproduce the problem and check a fix.
 
 ### Relaxing Music & Frequencies You Can Feel
+
+Write a listening plan here. The separate SONARA app pairs music with frequency layers and optional vibration.
 
 > Write a seven-minute listening plan with six minutes of rain followed by quiet. Leave out fades and loops.
 

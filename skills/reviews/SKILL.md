@@ -1,6 +1,6 @@
 ---
 name: "reviews"
-description: "Plan customer review requests and generate fast, personalized replies that lift your rating and bring back repeat business."
+description: "Draft Google review requests and personalized replies. Spot recurring complaints and choose one service improvement."
 ---
 
 # Get More Google Reviews & Reply Faster

@@ -1,6 +1,6 @@
 ---
 name: "find-my-money"
-description: "Recover forgotten flight credits, missing refunds, and duplicate charges before they expire using redacted records you provide."
+description: "Check unused flight credits, missing refunds and duplicate charges from redacted figures. Draft a question for the issuer."
 ---
 
 # Find Unused Travel Credits & Refunds

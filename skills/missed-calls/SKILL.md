@@ -1,6 +1,6 @@
 ---
 name: "missed-calls"
-description: "Estimate missed-call revenue and plan how an AI receptionist answers incoming calls 24/7 and books appointments automatically so you don't have to pay a receptionist for every shift."
+description: "Estimate missed bookings and compare the cost of an AI receptionist. The separate TownTide Voice service answers incoming calls and books appointments around the clock."
 ---
 
 # AI Receptionist for Calls & Appointment Booking

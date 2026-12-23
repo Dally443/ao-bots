@@ -15,7 +15,7 @@ Give a short sequence the front desk can follow.
 
 1. Confirm the guest’s goal in one question, such as strength, classes, recovery or a schedule that fits work.
 2. Offer one intro visit or beginner class that matches that goal, with time, place and what to bring.
-3. After the visit, send one thank-you and one membership invitation. Stop after that unless the guest replies.
+3. Draft a thank-you with a membership invitation for the front desk to review. Leave delivery to the owner.
 4. Record only aggregate counts: first visits, follow-ups sent, memberships started.
 
 Keep the tone helpful. Never pressure a guest, invent a discount or promise results.
@@ -26,7 +26,7 @@ Use the class list the owner supplies. If a guest wants low-impact movement, sug
 
 ## Estimate membership conversion
 
-Use whole, nonnegative counts. First visits minus memberships started cannot be negative. If the owner supplies a conversion rate, multiply first visits by that rate and cap the result at spare membership capacity if known. Show observed counts, assumptions and the estimate separately. A small sample describes that period alone. Never present hoped-for signups as completed sales.
+Use whole, nonnegative counts. Count only memberships from that same first-visit group. If memberships exceed visits, ask for corrected counts. With zero visits report that conversion is undefined. Accept rates only from 0% through 100%. If the owner supplies a conversion rate, multiply first visits by that rate and cap the result at spare membership capacity if known. Show observed counts, assumptions and the estimate separately. A small sample describes that period alone. Never present hoped-for signups as completed sales.
 
 Example: 20 first visits, 8 memberships started. Conversion is 8 ÷ 20 = 40%. If next month also brings 20 first visits and the same rate holds, the planning estimate is 8 memberships. If a clearer class match and one follow-up lift the rate to 50%, the estimate becomes 10. Label the lift as an assumption until the owner measures it.
 

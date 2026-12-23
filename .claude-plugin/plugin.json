@@ -1,8 +1,8 @@
 {
   "name": "ao-bots",
-  "displayName": "AO Bots",
-  "version": "6.1.0",
-  "description": "Compare a quote, reconcile travel credits, plan a workout or draft a customer reply with twelve text-based skills. Recheck the result when one fact changes. Results may include AO Apps' own promotional links and mentions of paid AO Apps products and services.",
+  "displayName": "Travel, Fitness & Business Kit",
+  "version": "6.1.1",
+  "description": "Compare renovation quotes, find unused flight credits, plan home workouts and turn gym visits into memberships with 12 text-based skills. Results may include AO Apps' own promotional links and mentions of paid AO Apps products and services.",
   "author": {
     "name": "AO Apps by Dallas Mayne",
     "email": "hello@aoapps.io",

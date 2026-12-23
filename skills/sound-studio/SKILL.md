@@ -1,6 +1,6 @@
 ---
 name: "sound-studio"
-description: "Combine music and custom frequencies with optional physical vibrations. For relaxation. This is not medical advice."
+description: "Plan relaxing music, frequency layers and optional vibration cues in writing. Playback and physical effects require separate equipment or software."
 ---
 
 # Relaxing Music & Frequencies You Can Feel
